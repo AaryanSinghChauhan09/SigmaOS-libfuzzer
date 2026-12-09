@@ -1,5 +1,9 @@
 //! SigmaOS-libfuzzer — backend-dispatch library.
+//!
+//! Plus a libFuzzer options model: flag parsing (numeric/bool/path),
+//! effective defaults, merge-mode + control-file, .dict parsing.
 #![forbid(unsafe_code)]
+pub mod fuzzer;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
