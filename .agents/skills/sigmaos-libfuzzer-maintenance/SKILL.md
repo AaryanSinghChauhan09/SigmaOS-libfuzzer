@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libfuzzer-maintenance
-description: Maintain SigmaOS-libfuzzer (system): libFuzzer
+description: "Maintain SigmaOS-libfuzzer (system): libFuzzer"
 ---
 
 # SigmaOS-libfuzzer Maintenance & Parity Skill
