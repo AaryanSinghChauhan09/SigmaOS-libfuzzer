@@ -3,7 +3,7 @@ name = "SigmaOS-libfuzzer"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "libFuzzer"
+description = "libFuzzer option/corpus model plus backend dispatch"
 upstream = []
 
 [contract]
