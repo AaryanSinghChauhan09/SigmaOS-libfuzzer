@@ -7,7 +7,7 @@ description = "libFuzzer option/corpus model plus backend dispatch"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-libfuzzer"]
 depends_on = []
 
 [maturity]
