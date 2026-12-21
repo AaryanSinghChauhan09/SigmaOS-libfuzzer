@@ -1,6 +1,6 @@
 # SigmaOS-libfuzzer
 
-- **Description:** libFuzzer
+- **Description:** libFuzzer option/corpus model plus backend dispatch
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~499 non-empty LOC
 - **Tests:** `tests/` present
