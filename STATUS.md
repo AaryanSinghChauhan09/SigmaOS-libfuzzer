@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** libFuzzer
+- **Description:** libFuzzer option/corpus model plus backend dispatch
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-libfuzzer` · Version `0.1.0` · Kind `development` · Category `Development`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
