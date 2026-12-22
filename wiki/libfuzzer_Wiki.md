@@ -4,7 +4,7 @@ libFuzzer
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-libfuzzer`
 - **Maturity:** Implemented
 - **Language:** rust
 
