@@ -1,6 +1,7 @@
 ## SigmaOS-libfuzzer
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-libfuzzer — Development Plan
 - [libfuzzer_Wiki](libfuzzer_Wiki.md) — SigmaOS-libfuzzer Component Wiki
 
 ## Fleet
